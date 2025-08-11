@@ -1,0 +1,46 @@
+{
+	"compiler": {
+		"version": "0.8.24+commit.e11b9ed9"
+	},
+	"language": "Solidity",
+	"output": {
+		"abi": [],
+		"devdoc": {
+			"details": "Provides information about the current execution context, including the sender of the transaction and its data. ",
+			"kind": "dev",
+			"methods": {},
+			"version": 1
+		},
+		"userdoc": {
+			"kind": "user",
+			"methods": {},
+			"version": 1
+		}
+	},
+	"settings": {
+		"compilationTarget": {
+			"contracts/FrangainToken.sol": "Context"
+		},
+		"evmVersion": "cancun",
+		"libraries": {},
+		"metadata": {
+			"bytecodeHash": "ipfs"
+		},
+		"optimizer": {
+			"enabled": true,
+			"runs": 200
+		},
+		"remappings": []
+	},
+	"sources": {
+		"contracts/FrangainToken.sol": {
+			"keccak256": "0xb3fcb5d3c130a9658042ab0431e860a748a8fd122f00399512fad814facd779a",
+			"license": "MIT",
+			"urls": [
+				"bzz-raw://d5a911f6c051be79c38452c8553847741d4d4a07d5ab87203e5c1094bcd9fb2a",
+				"dweb:/ipfs/QmZxX6uiDwET2ZQJ6FeACiW5xA4XSiB9Fuh1W8GcDmjmxE"
+			]
+		}
+	},
+	"version": 1
+}
